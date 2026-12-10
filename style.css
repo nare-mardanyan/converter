@@ -1,0 +1,52 @@
+body{
+    background-color: rgb(233, 233, 233);
+    margin: 0;
+}
+#convert-header {
+  background-color: #004385;
+  color: #1c110a;
+  height: 350px;
+  display: flex;
+  align-items: center;
+  flex-direction: column;
+  padding: 30px 80px;
+}
+#unit-input {
+  background-color: transparent;
+  height: 100px;
+  width: 180px;
+  border: #f4beff 2px solid;
+  font-size: 70px;
+  font-weight: bold;
+  text-align: center;
+  line-height: 20px;
+  color: #fcfcfc;
+  border-radius: 10px;
+  margin: 30px;
+}
+#header-title {
+  color: #fcfcfc;
+}
+#unit-input::placeholder {
+  color: #fcfcfc;
+}
+#convert-btn{
+    padding: 10px 20px;
+    margin: 30px;
+    background-color: #fcfcfc;
+    border: none;
+    border-radius: 10px;
+    font-size: 15px;
+    font-weight: bold;
+    color: #1C110A;
+}
+#convert-btn:hover{
+    background-color: #f4beff;
+    cursor: pointer;
+}
+.convertion-card{
+    background-color: #fcfcfc;
+    padding: 10px 30px;
+    margin: 10px;
+    border-radius: 10px;
+}
