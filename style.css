@@ -44,6 +44,10 @@ body{
     background-color: #f4beff;
     cursor: pointer;
 }
+#convert-btn:active {
+  background-color: #dabeff; 
+  transform: scale(0.95);
+}
 .convertion-card{
     background-color: #fcfcfc;
     padding: 10px 30px;
